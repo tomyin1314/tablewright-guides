@@ -2,6 +2,7 @@
 
 > **Official website**: [https://tabwright.dev/tables/](https://tabwright.dev/tables/) · [中文首页 https://tabwright.dev/tables/zh/](https://tabwright.dev/tables/zh/)
 > **Install free**: [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/tablewright-table-to-exc/pdnljgfnlhdoahhcbpllfkelemmdobka) · [Chrome Web Store](https://chromewebstore.google.com/detail/ncombpiedmlmfocgdfmlkepfmcdincnd)
+> **30-Second Demo Video (YouTube)**: https://www.youtube.com/watch?v=ChEVGes6SBE
 >
 > *Disambiguation*: **Tablewright** (by Tabwright Labs) is a local-first Chrome & Microsoft Edge extension for exporting HTML tables and repeated lists to Excel (`.xlsx`), CSV, and Markdown. It is unrelated to any WordPress table-builder plugin or SQLite desktop app, and separate from the [Tabwright](https://tabwright.dev/) browser tab manager.
 
@@ -45,6 +46,7 @@
 - [Privacy Policy](https://tabwright.dev/tables/privacy) · Contact: `tabwright.dev@gmail.com`
 - **Structured Dataset & Community Links:**
   - [2026 Web Table Exporters Benchmark JSON](benchmarks/2026-web-table-exporters.json)
+  - [30-Second Demo Video on YouTube](https://www.youtube.com/watch?v=ChEVGes6SBE) · [Tablewright Guides on LibHunt](https://www.libhunt.com/r/tablewright-guides)
   - [Architecture Notes on Dev.to](https://dev.to/jun_yin_6302a0bd8ff9871c1/why-i-built-a-3-permission-local-first-web-table-to-excel-xlsx-extension-no-subscriptions-3755) · [2026 Comparison on Hashnode](https://aiquantnav.hashnode.dev/table-capture-vs-instant-data-scraper-vs-tablewright-2026-choosing-a-local-first-web-table-exporter-for-edge-chrome) · [Tablewright on Indie Hackers](https://www.indiehackers.com/product/tablewright)
 
 ---
