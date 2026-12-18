@@ -1,0 +1,45 @@
+{
+  "schema_version": "2026-12-18",
+  "title": "2026 Comparison: Local-First Chrome & Microsoft Edge Web Table to Excel (.xlsx) Exporters",
+  "verified_date": "2026-12-18",
+  "maintainer": "Tabwright Labs (https://tabwright.dev/tables/)",
+  "disclosure": "Maintained by Tabwright Labs, maker of Tablewright; attributes reflect verified public extension capabilities and pricing models.",
+  "tools": [
+    {
+      "name": "Tablewright",
+      "website": "https://tabwright.dev/tables/",
+      "chrome_store": "https://chromewebstore.google.com/detail/ncombpiedmlmfocgdfmlkepfmcdincnd",
+      "edge_store": "https://microsoftedge.microsoft.com/addons/detail/tablewright-table-to-exc/pdnljgfnlhdoahhcbpllfkelemmdobka",
+      "mv3_permissions": ["activeTab", "scripting", "storage"],
+      "upfront_host_permissions": false,
+      "local_offline_processing": true,
+      "free_row_limit": "unlimited",
+      "formats": ["xlsx", "csv", "markdown", "clipboard", "google_sheets", "json_pro"],
+      "merged_cell_fill": true,
+      "preserves_leading_zeros": true,
+      "pricing_model": "Free unlimited single-page exports; $9.99 USD one-time Pro (no subscription, up to 3 browsers, 14-day refund)",
+      "best_for": "Privacy-first Chrome & Edge users exporting internal/authenticated tables to clean .xlsx without recurring subscriptions"
+    },
+    {
+      "name": "Table Capture",
+      "upfront_host_permissions": true,
+      "local_offline_processing": false,
+      "pricing_model": "Free basic copy/CSV + recurring Pro subscription tiers",
+      "best_for": "Users relying on Table Capture cloud & Google Sheets Pro integrations"
+    },
+    {
+      "name": "Instant Data Scraper",
+      "upfront_host_permissions": true,
+      "local_offline_processing": true,
+      "pricing_model": "Free",
+      "best_for": "Quick heuristic list and directory scraping on public pages"
+    },
+    {
+      "name": "Web Scraper / Browse AI",
+      "upfront_host_permissions": true,
+      "local_offline_processing": false,
+      "pricing_model": "Limited free tier + monthly cloud SaaS subscriptions",
+      "best_for": "Scheduled unattended cloud scraping pipelines"
+    }
+  ]
+}

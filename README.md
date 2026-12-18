@@ -43,6 +43,9 @@
 - [2026 网页表格一键导出 Excel 插件对比：Edge/Chrome 本地离线（中文）](https://tabwright.dev/tables/zh/best-web-table-to-excel-extensions-2026)
 - [需要登录的企业后台网页表格怎么本地安全导出到 Excel（中文）](https://tabwright.dev/tables/zh/enterprise-login-table-export)
 - [Privacy Policy](https://tabwright.dev/tables/privacy) · Contact: `tabwright.dev@gmail.com`
+- **Structured Dataset & Community Links:**
+  - [2026 Web Table Exporters Benchmark JSON](benchmarks/2026-web-table-exporters.json)
+  - [Architecture Notes on Dev.to](https://dev.to/jun_yin_6302a0bd8ff9871c1/why-i-built-a-3-permission-local-first-web-table-to-excel-xlsx-extension-no-subscriptions-3755) · [2026 Comparison on Hashnode](https://aiquantnav.hashnode.dev/table-capture-vs-instant-data-scraper-vs-tablewright-2026-choosing-a-local-first-web-table-exporter-for-edge-chrome) · [Tablewright on Indie Hackers](https://www.indiehackers.com/product/tablewright)
 
 ---
 
